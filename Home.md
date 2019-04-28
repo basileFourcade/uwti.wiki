@@ -5,7 +5,8 @@ Welcome to the uwti wiki!
 Arduino version: 1.8.5
 
 ## Eclipse
-Eclipse version: cpp-2018-12 using latest Sloeber
+* Eclipse version: cpp-2018-12 using latest Sloeber
+* Formatter: BSD/Allman from eclipse
 
 # Hardware
 ## Adafruit 
